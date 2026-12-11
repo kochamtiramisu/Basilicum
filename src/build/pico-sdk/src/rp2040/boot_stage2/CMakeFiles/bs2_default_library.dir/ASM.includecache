@@ -1,0 +1,10 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/pico-sdk/src/rp2040/boot_stage2/bs2_default_padded_checksummed.S
+

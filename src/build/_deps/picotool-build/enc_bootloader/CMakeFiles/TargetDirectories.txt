@@ -1,0 +1,2 @@
+C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/CMakeFiles/edit_cache.dir
+C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/CMakeFiles/rebuild_cache.dir
