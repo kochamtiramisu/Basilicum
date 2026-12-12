@@ -77,8 +77,6 @@ preinstall: pico-sdk/preinstall
 
 # The main recursive "clean" target.
 clean: CMakeFiles/blink.dir/clean
-clean: CMakeFiles/picotoolForceReconfigure.dir/clean
-clean: CMakeFiles/picotoolBuild.dir/clean
 clean: pico-sdk/clean
 .PHONY : clean
 
@@ -2352,7 +2350,6 @@ pico-sdk/tools/clean:
 # Target rules for target CMakeFiles/blink.dir
 
 # All Build rule for target.
-CMakeFiles/blink.dir/all: CMakeFiles/picotoolBuild.dir/all
 CMakeFiles/blink.dir/all: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\blink.dir\build.make CMakeFiles/blink.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\blink.dir\build.make CMakeFiles/blink.dir/build
@@ -2361,7 +2358,7 @@ CMakeFiles/blink.dir/all: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default
 
 # Build rule for subdir invocation for target.
 CMakeFiles/blink.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" 78
+	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" 69
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/blink.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" 0
 .PHONY : CMakeFiles/blink.dir/rule
@@ -2380,70 +2377,6 @@ CMakeFiles/blink.dir/codegen:
 CMakeFiles/blink.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\blink.dir\build.make CMakeFiles/blink.dir/clean
 .PHONY : CMakeFiles/blink.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/picotoolForceReconfigure.dir
-
-# All Build rule for target.
-CMakeFiles/picotoolForceReconfigure.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\picotoolForceReconfigure.dir\build.make CMakeFiles/picotoolForceReconfigure.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\picotoolForceReconfigure.dir\build.make CMakeFiles/picotoolForceReconfigure.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" --progress-num= "Built target picotoolForceReconfigure"
-.PHONY : CMakeFiles/picotoolForceReconfigure.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/picotoolForceReconfigure.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" 0
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/picotoolForceReconfigure.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" 0
-.PHONY : CMakeFiles/picotoolForceReconfigure.dir/rule
-
-# Convenience name for target.
-picotoolForceReconfigure: CMakeFiles/picotoolForceReconfigure.dir/rule
-.PHONY : picotoolForceReconfigure
-
-# codegen rule for target.
-CMakeFiles/picotoolForceReconfigure.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\picotoolForceReconfigure.dir\build.make CMakeFiles/picotoolForceReconfigure.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" --progress-num= "Finished codegen for target picotoolForceReconfigure"
-.PHONY : CMakeFiles/picotoolForceReconfigure.dir/codegen
-
-# clean rule for target.
-CMakeFiles/picotoolForceReconfigure.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\picotoolForceReconfigure.dir\build.make CMakeFiles/picotoolForceReconfigure.dir/clean
-.PHONY : CMakeFiles/picotoolForceReconfigure.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/picotoolBuild.dir
-
-# All Build rule for target.
-CMakeFiles/picotoolBuild.dir/all: CMakeFiles/picotoolForceReconfigure.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\picotoolBuild.dir\build.make CMakeFiles/picotoolBuild.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\picotoolBuild.dir\build.make CMakeFiles/picotoolBuild.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" --progress-num=72,73,74,75,76,77,78,79,80 "Built target picotoolBuild"
-.PHONY : CMakeFiles/picotoolBuild.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/picotoolBuild.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" 9
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/picotoolBuild.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" 0
-.PHONY : CMakeFiles/picotoolBuild.dir/rule
-
-# Convenience name for target.
-picotoolBuild: CMakeFiles/picotoolBuild.dir/rule
-.PHONY : picotoolBuild
-
-# codegen rule for target.
-CMakeFiles/picotoolBuild.dir/codegen: CMakeFiles/picotoolForceReconfigure.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\picotoolBuild.dir\build.make CMakeFiles/picotoolBuild.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" --progress-num=72,73,74,75,76,77,78,79,80 "Finished codegen for target picotoolBuild"
-.PHONY : CMakeFiles/picotoolBuild.dir/codegen
-
-# clean rule for target.
-CMakeFiles/picotoolBuild.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\picotoolBuild.dir\build.make CMakeFiles/picotoolBuild.dir/clean
-.PHONY : CMakeFiles/picotoolBuild.dir/clean
 
 #=============================================================================
 # Target rules for target pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir
@@ -2548,7 +2481,7 @@ pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/clean:
 pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pioasmBuild.dir/all:
 	$(MAKE) $(MAKESILENT) -f pico-sdk\src\rp2_common\pico_status_led\CMakeFiles\pioasmBuild.dir\build.make pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pioasmBuild.dir/depend
 	$(MAKE) $(MAKESILENT) -f pico-sdk\src\rp2_common\pico_status_led\CMakeFiles\pioasmBuild.dir\build.make pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pioasmBuild.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" --progress-num=81,82,83,84,85,86,87,88 "Built target pioasmBuild"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" --progress-num=72,73,74,75,76,77,78,79 "Built target pioasmBuild"
 .PHONY : pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pioasmBuild.dir/all
 
 # Build rule for subdir invocation for target.
@@ -2565,7 +2498,7 @@ pioasmBuild: pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pioasmBuild.dir/
 # codegen rule for target.
 pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pioasmBuild.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f pico-sdk\src\rp2_common\pico_status_led\CMakeFiles\pioasmBuild.dir\build.make pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pioasmBuild.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" --progress-num=81,82,83,84,85,86,87,88 "Finished codegen for target pioasmBuild"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\Piotr\Documents\AGH\SYSTEMY MIKROPROC\Basilicum\src\build\CMakeFiles" --progress-num=72,73,74,75,76,77,78,79 "Finished codegen for target pioasmBuild"
 .PHONY : pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pioasmBuild.dir/codegen
 
 # clean rule for target.

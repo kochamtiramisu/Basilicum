@@ -1,6 +1,4 @@
 C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/blink.dir
-C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/picotoolForceReconfigure.dir
-C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/picotoolBuild.dir
 C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/edit_cache.dir
 C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/rebuild_cache.dir
 C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/pico-sdk/CMakeFiles/edit_cache.dir
