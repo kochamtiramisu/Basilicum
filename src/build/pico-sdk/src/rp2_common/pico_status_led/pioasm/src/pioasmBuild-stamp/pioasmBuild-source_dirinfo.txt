@@ -4,6 +4,6 @@
 
 method=source_dir
 command=
-source_dir=C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/pico-sdk/tools/pioasm
+source_dir=C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/pico-sdk/tools/pioasm
 work_dir=
 

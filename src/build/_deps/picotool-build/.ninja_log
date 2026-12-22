@@ -1,0 +1,53 @@
+# ninja log v6
+22	174	8196779468726814	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-mkdir	fb861ed5e8fe60b0
+22	174	8196779468726814	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-mkdir	fb861ed5e8fe60b0
+39	211	8196779469056849	model/rp2350_a2_rom_end.h	4687c9d719d33ec4
+39	211	8196779469056849	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/model/rp2350_a2_rom_end.h	4687c9d719d33ec4
+55	213	8196779469118093	model/rp2350_a3_rom_end.h	588c5211dc2d379f
+55	213	8196779469118093	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/model/rp2350_a3_rom_end.h	588c5211dc2d379f
+75	218	8196779469178107	model/rp2350_a4_rom_end.h	569117aed78c91c0
+75	218	8196779469178107	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/model/rp2350_a4_rom_end.h	569117aed78c91c0
+175	350	8196779470458206	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-download	7092029b8e0765ea
+175	350	8196779470458206	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-download	7092029b8e0765ea
+351	518	8196779472193519	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-update	7c2c040b7c41e87
+351	518	8196779472193519	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-update	7c2c040b7c41e87
+518	669	8196779473643644	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-patch	9d54e188afb8cf9d
+518	669	8196779473643644	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-patch	9d54e188afb8cf9d
+94	1798	8196779468056748	errors/CMakeFiles/errors.dir/errors.cpp.obj	3a27a0cd113f7fdf
+1801	2923	8196779485130092	errors/liberrors.a	56c5efdf74836b54
+218	3417	8196779469298106	model/CMakeFiles/model.dir/model.cpp.obj	bb56fdf404dca6b9
+3418	3651	8196779501294201	model/libmodel.a	180424ffd72408dd
+237	5154	8196779469478144	elf2uf2/CMakeFiles/elf2uf2.dir/elf2uf2.cpp.obj	cab7f6cefd784349
+670	5447	8196779521475439	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-configure	aea953ca96489f8a
+670	5447	8196779521475439	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-configure	aea953ca96489f8a
+5448	5567	8196779521595454	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-build	54d0d6d7a64687be
+5448	5567	8196779521595454	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-build	54d0d6d7a64687be
+5567	5650	8196779522785558	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-install	259469dbba52d1c6
+5567	5650	8196779522785558	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-install	259469dbba52d1c6
+5650	5820	8196779525195737	CMakeFiles/enc_bootloader-complete	85daa591941082de
+5650	5820	8196779525195737	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-done	85daa591941082de
+5650	5820	8196779525195737	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/CMakeFiles/enc_bootloader-complete	85daa591941082de
+5650	5820	8196779525195737	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-done	85daa591941082de
+5820	6472	8196779531706265	enc_bootloader_elf.h	878f950973cc1455
+5820	6472	8196779531706265	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader_elf.h	878f950973cc1455
+6472	8074	8196779531836268	CMakeFiles/picotool.dir/data_locs.cpp.obj	239f65329dbe9e8e
+6514	9349	8196779532256323	CMakeFiles/picotool.dir/lib/whereami/whereami.c.obj	e477f8a1b547c895
+6483	9780	8196779531946282	CMakeFiles/picotool.dir/get_enc_bootloader.cpp.obj	48363f51766775fd
+6494	10825	8196779532046298	CMakeFiles/picotool.dir/no_otp.cpp.obj	323b6a5a4b0cfb3b
+6525	10894	8196779532356308	CMakeFiles/picotool.dir/lib/whereami/whereami++.cpp.obj	1e46ae5440d495ac
+247	11190	8196779469578139	bintool/CMakeFiles/bintool.dir/bintool.cpp.obj	e11e51a1b1ead601
+228	12994	8196779469388115	elf/CMakeFiles/elf.dir/elf_file.cpp.obj	a0dd1bdcd57afd8a
+12995	13175	8196779597067677	elf/libelf.a	cd58cb768bbf1c95
+13175	13379	8196779598857826	elf2uf2/libelf2uf2.a	d3b3cc67e6f3f704
+13190	13406	8196779599007835	bintool/libbintool.a	eae1cdbcf3c715f8
+6504	41720	8196779532146315	CMakeFiles/picotool.dir/main.cpp.obj	142de23515116c41
+41721	42272	8196779884321648	picotool.exe	2d81d42afb60f7a1
+64	160	8196779891462158	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-build	54d0d6d7a64687be
+64	160	8196779891462158	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-build	54d0d6d7a64687be
+160	233	8196779892422256	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-install	259469dbba52d1c6
+160	233	8196779892422256	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-install	259469dbba52d1c6
+233	388	8196779894622413	CMakeFiles/enc_bootloader-complete	85daa591941082de
+233	388	8196779894622413	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-done	85daa591941082de
+233	388	8196779894622413	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/CMakeFiles/enc_bootloader-complete	85daa591941082de
+233	388	8196779894622413	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-done	85daa591941082de
+388	698	8196779894702408	CMakeFiles/install.util	8f5cce5572a7dacc

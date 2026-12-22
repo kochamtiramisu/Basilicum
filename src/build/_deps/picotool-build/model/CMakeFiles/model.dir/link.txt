@@ -1,2 +1,0 @@
-C:\MinGW64\bin\ar.exe qc libmodel.a CMakeFiles/model.dir/model.cpp.obj
-C:\MinGW64\bin\ranlib.exe libmodel.a

@@ -1,4 +1,4 @@
-// Padded and checksummed version of: C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.bin
+// Padded and checksummed version of: C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.bin
 
 .cpu cortex-m0plus
 .thumb

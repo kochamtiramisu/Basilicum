@@ -1,0 +1,21 @@
+# ninja log v6
+5	116	8196778982173169	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-mkdir	61a8e92b3d2a05ab
+5	116	8196778982173169	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-mkdir	61a8e92b3d2a05ab
+117	6453	8196779045535553	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-download	47efec80a0b5d5a2
+117	6453	8196779045535553	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-download	47efec80a0b5d5a2
+6454	6746	8196779045625535	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-update	d0f3e5934cd8c753
+6454	6746	8196779045625535	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-update	d0f3e5934cd8c753
+6746	6866	8196779049665852	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-patch	f7ded85eb78d52fc
+6746	6866	8196779049665852	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-patch	f7ded85eb78d52fc
+6866	6982	8196779050825944	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-configure	9d3699c8be62661
+6866	6982	8196779050825944	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-configure	9d3699c8be62661
+6982	7102	8196779052016034	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-build	4d553096229b45a9
+6982	7102	8196779052016034	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-build	4d553096229b45a9
+7102	7223	8196779053236139	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-install	5e32675380b64a7
+7102	7223	8196779053236139	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-install	5e32675380b64a7
+7223	7344	8196779054436230	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-test	887f18171202550
+7223	7344	8196779054436230	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-test	887f18171202550
+7345	7502	8196779056016403	CMakeFiles/picotool-populate-complete	9bcab20ba01bf67a
+7345	7502	8196779056016403	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-done	9bcab20ba01bf67a
+7345	7502	8196779056016403	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-subbuild/CMakeFiles/picotool-populate-complete	9bcab20ba01bf67a
+7345	7502	8196779056016403	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-done	9bcab20ba01bf67a

@@ -1,2 +1,0 @@
-C:\MinGW64\bin\ar.exe qc liberrors.a CMakeFiles/errors.dir/errors.cpp.obj
-C:\MinGW64\bin\ranlib.exe liberrors.a

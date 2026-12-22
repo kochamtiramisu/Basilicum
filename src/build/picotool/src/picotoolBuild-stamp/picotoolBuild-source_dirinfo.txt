@@ -4,6 +4,6 @@
 
 method=source_dir
 command=
-source_dir=C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-src
+source_dir=C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/_deps/picotool-src
 work_dir=
 

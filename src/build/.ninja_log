@@ -1,0 +1,105 @@
+# ninja log v6
+55283	56541	8196779913099930	CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/sem.c.obj	2de0650f38580eaf
+55369	56535	8196779914055188	CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/critical_section.c.obj	19b610e099aad9d7
+55314	56515	8196779913369970	CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj	cfa93d2356e376b6
+54215	55773	8196779902363036	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj	897ab7207f7fa313
+54262	55746	8196779902833080	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj	2c40104b8756971d
+54201	55403	8196779902213018	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.obj	603d8ec11f17eefb
+54295	55334	8196779903163107	CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj	a88395c91da49662
+54311	55307	8196779903353117	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj	c25a7e986039fe8f
+54246	54905	8196779902673055	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_common/common.c.obj	60183e6296fe0a2
+54277	54710	8196779902993099	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/custom_panic_function.S.obj	308928c5e554097f
+54330	55359	8196779903523117	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj	17aaddabddb5b35d
+54010	54186	8196779901943010	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-done	4dd0a5319a62d9c8
+55752	56786	8196779917770934	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj	b63a2a2fe7e9666e
+54010	54186	8196779901943010	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/picotoolBuild-complete	4dd0a5319a62d9c8
+588	1036	8196779370474578	pico-sdk/src/rp2040/boot_stage2/bs2_default.dis	39f523bd20a3d28f
+165	286	8196779362953978	picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir	30aac75781858bdf
+54779	56545	8196779908128906	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj	133a97f90c40dca3
+52983	53776	8196779890051956	picotool/src/picotoolBuild-stamp/picotoolBuild-install	87324db0dac96e6d
+588	1036	8196779370474578	pico-sdk/src/rp2040/boot_stage2/bs2_default.elf	39f523bd20a3d28f
+547	687	8196779366934298	picotool/src/picotoolBuild-stamp/picotoolBuild-patch	dbf932a956ca3f04
+415	544	8196779365524196	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update	6b2f036f47915102
+588	1036	8196779370474578	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.dis	39f523bd20a3d28f
+689	10592	8196779466006580	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure	9a760e779890406c
+415	544	8196779365524196	picotool/src/picotoolBuild-stamp/picotoolBuild-update	6b2f036f47915102
+288	413	8196779364224097	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download	a6df874bdf107bc9
+288	413	8196779364224097	picotool/src/picotoolBuild-stamp/picotoolBuild-download	a6df874bdf107bc9
+76	159	8196779360993817	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/picotoolForceReconfigure	2557e83624bb71c9
+54920	55627	8196779910019360	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.obj	f5289edfa2c7dfe5
+165	286	8196779362953978	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir	30aac75781858bdf
+1038	1251	8196779372634757	pico-sdk/src/rp2040/boot_stage2/bs2_default.bin	76ed3a4c70685059
+55480	57058	8196779916250514	CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj	b883ad630ce03e2f
+54230	54998	8196779902513054	CMakeFiles/blink.dir/pico-sdk/src/rp2040/pico_platform/platform.c.obj	26d961c915703bab
+2737	2854	8196779387601155	pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/bs2_default_padded_checksummed.S.obj	385979c23785e4d
+1253	2735	8196779387381151	pico-sdk/src/rp2040/boot_stage2/bs2_default_padded_checksummed.S	5237255da6cd081c
+55725	56552	8196779917505777	CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/timeout_helper.c.obj	c26b6ee650e32845
+76	159	8196779360993817	CMakeFiles/picotoolForceReconfigure	2557e83624bb71c9
+53778	54007	8196779900122867	picotool/src/picotoolBuild-stamp/picotoolBuild-test	5b4025373c3a4392
+547	687	8196779366934298	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch	dbf932a956ca3f04
+1253	2735	8196779387381151	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/pico-sdk/src/rp2040/boot_stage2/bs2_default_padded_checksummed.S	5237255da6cd081c
+55778	56729	8196779917990957	CMakeFiles/blink.dir/pico-sdk/src/common/pico_util/datetime.c.obj	1ddd13d9a4a7cd22
+55338	56549	8196779913605161	CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj	ffd1d4ab46a256cf
+10596	52980	8196779466206599	picotool/src/picotoolBuild-stamp/picotoolBuild-build	5b5222e677d59b30
+98	582	8196779361193831	pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/compile_time_choice.S.obj	55bcbf1fae7c1c04
+689	10592	8196779466006580	picotool/src/picotoolBuild-stamp/picotoolBuild-configure	9a760e779890406c
+10596	52980	8196779466206599	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build	5b5222e677d59b30
+52983	53776	8196779890051956	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install	87324db0dac96e6d
+53778	54007	8196779900122867	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test	5b4025373c3a4392
+54010	54186	8196779901943010	CMakeFiles/picotoolBuild-complete	4dd0a5319a62d9c8
+1038	1251	8196779372634757	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.bin	76ed3a4c70685059
+54010	54186	8196779901943010	picotool/src/picotoolBuild-stamp/picotoolBuild-done	4dd0a5319a62d9c8
+49	3224	8196780326994108	build.ninja	ca67f8c3a3d9218c
+94	892	8196780328734251	CMakeFiles/blink.dir/pico-sdk/src/common/pico_util/fixed_bitset.c.obj	58b98694b2a57824
+125	1033	8196780329034274	CMakeFiles/blink.dir/pico-sdk/src/common/pico_util/queue.c.obj	c6fda41afbd39f46
+141	1054	8196780329204295	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_uart/uart.c.obj	b53e7136b506ba8e
+182	1193	8196780331604483	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj	ab195102b1026c57
+400	1224	8196780332924889	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.obj	d8b438b66deb7c90
+537	1603	8196780334044952	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.obj	9659716ab54aadac
+645	1639	8196780336475150	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj	527667f42afd587c
+1036	1688	8196780338145286	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.obj	6528ad8dfea0777c
+1058	1765	8196780339355390	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.obj	1d6e92c821487ded
+109	1861	8196780328864266	CMakeFiles/blink.dir/pico-sdk/src/common/pico_util/pheap.c.obj	b561816eb0fa85cb
+1201	1884	8196780339795813	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_flash/flash.c.obj	b8c365cfe7101e88
+159	1907	8196780329434320	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj	cbf5ac1dd6a563e
+1619	1941	8196780343986579	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_divider/divider.S.obj	979b12560d650311
+1648	2180	8196780344471805	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj	d37c92f85cc34bf3
+910	2220	8196780337915270	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj	329bb345d7b96113
+1865	2478	8196780346437002	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.obj	23f0208655acb96c
+1911	2503	8196780346972169	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj	9b04018b66242b91
+1228	2533	8196780343606548	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj	708af3edf4458cea
+2156	2559	8196780349367515	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj	80054de69805173d
+2185	2656	8196780349782642	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj	e5df93b8fa4b2dc1
+1709	2760	8196780345111774	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj	997db2e05281d6b
+1842	2823	8196780346196984	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj	e27fb719e9e16156
+2509	2955	8196780352923176	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj	d886bdae54e8eb09
+2537	2995	8196780353163192	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.obj	f9804d430633307a
+1887	3155	8196780346662139	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_rtc/rtc.c.obj	a24076c3d3d8023f
+2583	3203	8196780354098407	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj	ef42b6142c309979
+2926	3266	8196780357133737	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj	7fd279b5e7827706
+2448	3333	8196780352333130	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj	d6b8064ee643e05c
+3121	3395	8196780359004216	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj	266033e6c40003c8
+2681	3647	8196780355038480	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj	4008d1b9be59d92d
+2976	3687	8196780357553781	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_malloc/malloc.c.obj	2d354ac798c12fdc
+3296	3932	8196780360779434	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj	49861af0e9c68ee1
+3590	4078	8196780364055225	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj	538787206ce13d08
+3236	4997	8196780360159392	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.obj	4d654ccec3653ed5
+3691	5031	8196780366880978	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/cxa_guard.c.obj	d1eb56ab948c4896
+3181	5036	8196780359599331	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_atomic/atomic.c.obj	55fdc2fa0100885f
+2483	5040	8196780352623144	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_math.c.obj	7da5cf4249591d9d
+2783	5047	8196780355668523	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_math.c.obj	57f2da0e9f90bc16
+3652	5052	8196780364325241	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj	5c18b6778a1fb9c0
+4082	5057	8196780369411214	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj	86da7961f71a33db
+4057	5173	8196780368371099	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj	f332854729e0db8f
+3367	5323	8196780361479505	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj	79c280390b006a0a
+118	849	8196780577668525	CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_thread_local/thread_local.c.obj	46824eeb56c55cb6
+64	535	8196785492171908	CMakeFiles/blink.dir/main.c.obj	56be6c9b958b5bec
+540	1517	8196785506557817	blink.elf	5f8c4cc55f26e5ea
+540	1517	8196785506557817	blink.dis	5f8c4cc55f26e5ea
+540	1517	8196785506557817	blink.hex	5f8c4cc55f26e5ea
+540	1517	8196785506557817	blink.bin	5f8c4cc55f26e5ea
+540	1517	8196785506557817	blink.uf2	5f8c4cc55f26e5ea
+540	1517	8196785506557817	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.dis	5f8c4cc55f26e5ea
+540	1517	8196785506557817	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.hex	5f8c4cc55f26e5ea
+540	1517	8196785506557817	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.bin	5f8c4cc55f26e5ea
+540	1517	8196785506557817	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.uf2	5f8c4cc55f26e5ea

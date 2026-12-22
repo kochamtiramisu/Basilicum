@@ -2,37 +2,37 @@
 	"sources" : 
 	[
 		{
-			"file" : "C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/picotoolBuild"
+			"file" : "C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/picotoolBuild"
 		},
 		{
-			"file" : "C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/picotoolBuild.rule"
+			"file" : "C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/picotoolBuild.rule"
 		},
 		{
-			"file" : "C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/picotoolBuild-complete.rule"
+			"file" : "C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/CMakeFiles/picotoolBuild-complete.rule"
 		},
 		{
-			"file" : "C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule"
+			"file" : "C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule"
 		},
 		{
-			"file" : "C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule"
+			"file" : "C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule"
 		},
 		{
-			"file" : "C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule"
+			"file" : "C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule"
 		},
 		{
-			"file" : "C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule"
+			"file" : "C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule"
 		},
 		{
-			"file" : "C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule"
+			"file" : "C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule"
 		},
 		{
-			"file" : "C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule"
+			"file" : "C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule"
 		},
 		{
-			"file" : "C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule"
+			"file" : "C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule"
 		},
 		{
-			"file" : "C:/Users/Piotr/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule"
+			"file" : "C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule"
 		}
 	],
 	"target" : 
