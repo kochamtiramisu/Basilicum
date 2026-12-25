@@ -103,3 +103,63 @@
 540	1517	8196785506557817	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.hex	5f8c4cc55f26e5ea
 540	1517	8196785506557817	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.bin	5f8c4cc55f26e5ea
 540	1517	8196785506557817	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.uf2	5f8c4cc55f26e5ea
+64	4086	8199045312470315	CMakeFiles/blink.dir/main.c.obj	56be6c9b958b5bec
+4089	7655	8199045388253070	blink.elf	5f8c4cc55f26e5ea
+4089	7655	8199045388253070	blink.dis	5f8c4cc55f26e5ea
+4089	7655	8199045388253070	blink.hex	5f8c4cc55f26e5ea
+4089	7655	8199045388253070	blink.bin	5f8c4cc55f26e5ea
+4089	7655	8199045388253070	blink.uf2	5f8c4cc55f26e5ea
+4089	7655	8199045388253070	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.dis	5f8c4cc55f26e5ea
+4089	7655	8199045388253070	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.hex	5f8c4cc55f26e5ea
+4089	7655	8199045388253070	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.bin	5f8c4cc55f26e5ea
+4089	7655	8199045388253070	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.uf2	5f8c4cc55f26e5ea
+84	570	8199096467070538	CMakeFiles/blink.dir/main.c.obj	56be6c9b958b5bec
+573	1544	8199096481577602	blink.elf	5f8c4cc55f26e5ea
+573	1544	8199096481577602	blink.dis	5f8c4cc55f26e5ea
+573	1544	8199096481577602	blink.hex	5f8c4cc55f26e5ea
+573	1544	8199096481577602	blink.bin	5f8c4cc55f26e5ea
+573	1544	8199096481577602	blink.uf2	5f8c4cc55f26e5ea
+573	1544	8199096481577602	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.dis	5f8c4cc55f26e5ea
+573	1544	8199096481577602	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.hex	5f8c4cc55f26e5ea
+573	1544	8199096481577602	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.bin	5f8c4cc55f26e5ea
+573	1544	8199096481577602	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.uf2	5f8c4cc55f26e5ea
+81	513	8199098252629837	CMakeFiles/blink.dir/main.c.obj	56be6c9b958b5bec
+516	1442	8199098266123929	blink.elf	5f8c4cc55f26e5ea
+516	1442	8199098266123929	blink.dis	5f8c4cc55f26e5ea
+516	1442	8199098266123929	blink.hex	5f8c4cc55f26e5ea
+516	1442	8199098266123929	blink.bin	5f8c4cc55f26e5ea
+516	1442	8199098266123929	blink.uf2	5f8c4cc55f26e5ea
+516	1442	8199098266123929	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.dis	5f8c4cc55f26e5ea
+516	1442	8199098266123929	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.hex	5f8c4cc55f26e5ea
+516	1442	8199098266123929	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.bin	5f8c4cc55f26e5ea
+516	1442	8199098266123929	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.uf2	5f8c4cc55f26e5ea
+91	547	8199107265974821	CMakeFiles/blink.dir/main.c.obj	56be6c9b958b5bec
+550	1082	8199107275831649	blink.elf	5f8c4cc55f26e5ea
+550	1082	8199107275831649	blink.dis	5f8c4cc55f26e5ea
+550	1082	8199107275831649	blink.hex	5f8c4cc55f26e5ea
+550	1082	8199107275831649	blink.bin	5f8c4cc55f26e5ea
+550	1082	8199107275831649	blink.uf2	5f8c4cc55f26e5ea
+550	1082	8199107275831649	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.dis	5f8c4cc55f26e5ea
+550	1082	8199107275831649	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.hex	5f8c4cc55f26e5ea
+550	1082	8199107275831649	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.bin	5f8c4cc55f26e5ea
+550	1082	8199107275831649	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.uf2	5f8c4cc55f26e5ea
+64	664	8199110245973507	CMakeFiles/blink.dir/main.c.obj	56be6c9b958b5bec
+667	1693	8199110262183944	blink.elf	5f8c4cc55f26e5ea
+667	1693	8199110262183944	blink.dis	5f8c4cc55f26e5ea
+667	1693	8199110262183944	blink.hex	5f8c4cc55f26e5ea
+667	1693	8199110262183944	blink.bin	5f8c4cc55f26e5ea
+667	1693	8199110262183944	blink.uf2	5f8c4cc55f26e5ea
+667	1693	8199110262183944	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.dis	5f8c4cc55f26e5ea
+667	1693	8199110262183944	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.hex	5f8c4cc55f26e5ea
+667	1693	8199110262183944	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.bin	5f8c4cc55f26e5ea
+667	1693	8199110262183944	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.uf2	5f8c4cc55f26e5ea
+81	516	8199111073179412	CMakeFiles/blink.dir/main.c.obj	56be6c9b958b5bec
+520	1040	8199111082702033	blink.elf	5f8c4cc55f26e5ea
+520	1040	8199111082702033	blink.dis	5f8c4cc55f26e5ea
+520	1040	8199111082702033	blink.hex	5f8c4cc55f26e5ea
+520	1040	8199111082702033	blink.bin	5f8c4cc55f26e5ea
+520	1040	8199111082702033	blink.uf2	5f8c4cc55f26e5ea
+520	1040	8199111082702033	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.dis	5f8c4cc55f26e5ea
+520	1040	8199111082702033	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.hex	5f8c4cc55f26e5ea
+520	1040	8199111082702033	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.bin	5f8c4cc55f26e5ea
+520	1040	8199111082702033	C:/Users/user/Documents/AGH/SYSTEMY MIKROPROC/Basilicum/src/build/blink.uf2	5f8c4cc55f26e5ea

@@ -140,11 +140,6 @@ Discarded input sections
  .text          0x00000000        0x0 CMakeFiles/blink.dir/main.c.obj
  .data          0x00000000        0x0 CMakeFiles/blink.dir/main.c.obj
  .bss           0x00000000        0x0 CMakeFiles/blink.dir/main.c.obj
- .text.motor_init
-                0x00000000       0x4c CMakeFiles/blink.dir/main.c.obj
- .bss.M         0x00000000       0x20 CMakeFiles/blink.dir/main.c.obj
- .bss.pump_1_on_flag
-                0x00000000        0x2 CMakeFiles/blink.dir/main.c.obj
  .text          0x00000000        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.obj
  .data          0x00000000        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.obj
  .bss           0x00000000        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.obj
@@ -173,8 +168,6 @@ Discarded input sections
                 0x00000000       0x30 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
  .text.gpio_get_function
                 0x00000000       0x14 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
- .text.gpio_set_pulls
-                0x00000000       0x24 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
  .text.gpio_set_irqover
                 0x00000000       0x24 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
  .text.gpio_set_inover
@@ -2722,7 +2715,7 @@ END GROUP
                 0x10000100                        __boot2_end__ = .
                 0x00000001                        ASSERT (((__boot2_end__ - __boot2_start__) == 0x100), ERROR: Pico second stage bootloader must be exactly 256 bytes in size for RP2040)
 
-.text           0x10000100     0x170c
+.text           0x10000100     0x1994
                 0x10000100                        __logical_binary_start = .
  *(.vectors)
  .vectors       0x10000100       0xd4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
@@ -2783,189 +2776,196 @@ END GROUP
  *(.init)
  SORT_BY_NAME(REVERSE(*libgcc.a:cmse_nonsecure_call.o))()
  *(EXCLUDE_FILE(*libm.a: *libgcc.a:) .text*)
- .text.motor_callback
-                0x10000280        0x4 CMakeFiles/blink.dir/main.c.obj
-                0x10000280                motor_callback
  .text.timer_callback
-                0x10000284       0x6c CMakeFiles/blink.dir/main.c.obj
-                0x10000284                timer_callback
+                0x10000280       0xbc CMakeFiles/blink.dir/main.c.obj
+                0x10000280                timer_callback
+ .text.motor_callback
+                0x1000033c      0x18c CMakeFiles/blink.dir/main.c.obj
+                0x1000033c                motor_callback
+ .text.motor_init
+                0x100004c8       0x4c CMakeFiles/blink.dir/main.c.obj
+                0x100004c8                motor_init
  .text.startup.main
-                0x100002f0       0x6c CMakeFiles/blink.dir/main.c.obj
-                0x100002f0                main
+                0x10000514       0xa8 CMakeFiles/blink.dir/main.c.obj
+                0x10000514                main
+ .text.gpio_set_pulls
+                0x100005bc       0x24 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
+                0x100005bc                gpio_set_pulls
  .text.gpio_init
-                0x1000035c       0x3c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
-                0x1000035c                gpio_init
- .text.panic    0x10000398       0x30 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
-                0x10000398                panic
+                0x100005e0       0x3c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
+                0x100005e0                gpio_init
+ .text.panic    0x1000061c       0x30 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
+                0x1000061c                panic
  .text.hw_claim_or_assert
-                0x100003c8       0x50 CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
-                0x100003c8                hw_claim_or_assert
+                0x1000064c       0x50 CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
+                0x1000064c                hw_claim_or_assert
  .text.next_striped_spin_lock_num
-                0x10000418       0x18 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
-                0x10000418                next_striped_spin_lock_num
+                0x1000069c       0x18 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
+                0x1000069c                next_striped_spin_lock_num
  .text.spin_locks_reset
-                0x10000430       0x1c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
-                0x10000430                spin_locks_reset
+                0x100006b4       0x1c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
+                0x100006b4                spin_locks_reset
  .text.runtime_init_per_core_irq_priorities
-                0x1000044c       0x48 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
-                0x1000044c                runtime_init_per_core_irq_priorities
+                0x100006d0       0x48 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+                0x100006d0                runtime_init_per_core_irq_priorities
  .text.irq_set_enabled
-                0x10000494       0x24 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
-                0x10000494                irq_set_enabled
+                0x10000718       0x24 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+                0x10000718                irq_set_enabled
  .text.irq_set_exclusive_handler
-                0x100004b8       0x54 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
-                0x100004b8                irq_set_exclusive_handler
+                0x1000073c       0x54 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+                0x1000073c                irq_set_exclusive_handler
  .text.lock_init
-                0x1000050c       0x10 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
-                0x1000050c                lock_init
+                0x10000790       0x10 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
+                0x10000790                lock_init
  .text.runtime_init_mutex
-                0x1000051c       0x50 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
-                0x1000051c                runtime_init_mutex
+                0x100007a0       0x50 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
+                0x100007a0                runtime_init_mutex
  .text.sleep_until_callback
-                0x1000056c        0x8 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x100007f0        0x8 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
  .text.alarm_pool_irq_handler
-                0x10000574      0x328 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x100007f8      0x328 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
  .text.runtime_init_default_alarm_pool
-                0x1000089c       0xcc CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
-                0x1000089c                runtime_init_default_alarm_pool
+                0x10000b20       0xcc CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x10000b20                runtime_init_default_alarm_pool
  .text.alarm_pool_get_default
-                0x10000968        0x8 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
-                0x10000968                alarm_pool_get_default
+                0x10000bec        0x8 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x10000bec                alarm_pool_get_default
  .text.alarm_pool_add_alarm_at_force_in_context
-                0x10000970       0xbc CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
-                0x10000970                alarm_pool_add_alarm_at_force_in_context
+                0x10000bf4       0xbc CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x10000bf4                alarm_pool_add_alarm_at_force_in_context
  .text.alarm_pool_cancel_alarm
-                0x10000a2c       0x74 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
-                0x10000a2c                alarm_pool_cancel_alarm
+                0x10000cb0       0x74 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x10000cb0                alarm_pool_cancel_alarm
  .text.best_effort_wfe_or_timeout
-                0x10000aa0      0x120 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
-                0x10000aa0                best_effort_wfe_or_timeout
+                0x10000d24      0x120 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x10000d24                best_effort_wfe_or_timeout
  .text.alarm_pool_add_repeating_timer_us
-                0x10000bc0      0x120 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
-                0x10000bc0                alarm_pool_add_repeating_timer_us
+                0x10000e44      0x120 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x10000e44                alarm_pool_add_repeating_timer_us
  .text.timer_hardware_alarm_claim
-                0x10000ce0       0x14 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
-                0x10000ce0                timer_hardware_alarm_claim
+                0x10000f64       0x14 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+                0x10000f64                timer_hardware_alarm_claim
  .text.timer_time_us_64
-                0x10000cf4       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
-                0x10000cf4                timer_time_us_64
+                0x10000f78       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+                0x10000f78                timer_time_us_64
  .text.time_us_64
-                0x10000d04       0x14 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
-                0x10000d04                time_us_64
+                0x10000f88       0x14 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+                0x10000f88                time_us_64
  .text.clock_configure_int_divider
-                0x10000d18       0xec CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
-                0x10000d18                clock_configure_int_divider
+                0x10000f9c       0xec CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+                0x10000f9c                clock_configure_int_divider
  .text.clock_configure_undivided
-                0x10000e04       0xe0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
-                0x10000e04                clock_configure_undivided
+                0x10001088       0xe0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+                0x10001088                clock_configure_undivided
  .text.clock_get_hz
-                0x10000ee4        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
-                0x10000ee4                clock_get_hz
+                0x10001168        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+                0x10001168                clock_get_hz
  .text.pll_init
-                0x10000ef0       0xb0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
-                0x10000ef0                pll_init
+                0x10001174       0xb0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
+                0x10001174                pll_init
  .text.tick_start
-                0x10000fa0       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
-                0x10000fa0                tick_start
+                0x10001224       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
+                0x10001224                tick_start
  .text.rom_func_lookup
-                0x10000fb0       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
-                0x10000fb0                rom_func_lookup
+                0x10001234       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
+                0x10001234                rom_func_lookup
  .text.rom_data_lookup
-                0x10000fc0       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
-                0x10000fc0                rom_data_lookup
+                0x10001244       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
+                0x10001244                rom_data_lookup
  .text.rom_funcs_lookup
-                0x10000fd0       0x44 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
-                0x10000fd0                rom_funcs_lookup
+                0x10001254       0x44 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
+                0x10001254                rom_funcs_lookup
  .text.xosc_init
-                0x10001014       0x28 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
-                0x10001014                xosc_init
+                0x10001298       0x28 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
+                0x10001298                xosc_init
  .text.first_per_core_initializer
-                0x1000103c        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+                0x100012c0        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
  .text.hard_assertion_failure
-                0x10001040        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
-                0x10001040                hard_assertion_failure
+                0x100012c4        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+                0x100012c4                hard_assertion_failure
  .text.runtime_run_initializers
-                0x1000104c       0x28 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
-                0x1000104c                runtime_run_initializers
+                0x100012d0       0x28 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+                0x100012d0                runtime_run_initializers
  .text.runtime_init_early_resets
-                0x10001074       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x10001074                runtime_init_early_resets
+                0x100012f8       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x100012f8                runtime_init_early_resets
  .text.runtime_init_usb_power_down
-                0x100010a0       0x1c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100010a0                runtime_init_usb_power_down
+                0x10001324       0x1c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x10001324                runtime_init_usb_power_down
  .text.runtime_init_post_clock_resets
-                0x100010bc       0x20 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100010bc                runtime_init_post_clock_resets
+                0x10001340       0x20 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x10001340                runtime_init_post_clock_resets
  .text.runtime_init_rp2040_gpio_ie_disable
-                0x100010dc       0x14 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100010dc                runtime_init_rp2040_gpio_ie_disable
+                0x10001360       0x14 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x10001360                runtime_init_rp2040_gpio_ie_disable
  .text.runtime_init_spin_locks_reset
-                0x100010f0        0x8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100010f0                runtime_init_spin_locks_reset
+                0x10001374        0x8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x10001374                runtime_init_spin_locks_reset
  .text.runtime_init_install_ram_vector_table
-                0x100010f8       0xb4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100010f8                runtime_init_install_ram_vector_table
+                0x1000137c       0xb4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x1000137c                runtime_init_install_ram_vector_table
  .text.runtime_init_clocks
-                0x100011ac       0xd8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
-                0x100011ac                runtime_init_clocks
- .text          0x10001284       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
+                0x10001430       0xd8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
+                0x10001430                runtime_init_clocks
+ .text          0x10001508       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
  .text.__wrap___aeabi_uidiv
-                0x10001294       0x4c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
-                0x10001294                __wrap___aeabi_uidivmod
-                0x10001294                div_u32u32
-                0x10001294                divmod_u32u32
-                0x10001294                __wrap___aeabi_uidiv
-                0x100012c4                divmod_u32u32_savestate
+                0x10001518       0x4c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
+                0x10001518                __wrap___aeabi_uidivmod
+                0x10001518                div_u32u32
+                0x10001518                divmod_u32u32
+                0x10001518                __wrap___aeabi_uidiv
+                0x10001548                divmod_u32u32_savestate
  .text.__aeabi_double_init
-                0x100012e0       0xa4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
-                0x100012e0                __aeabi_double_init
+                0x10001564       0xa4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
+                0x10001564                __aeabi_double_init
  .text.double_table_shim_on_use_helper
-                0x10001384       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
-                0x10001384                double_table_shim_on_use_helper
+                0x10001608       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
+                0x10001608                double_table_shim_on_use_helper
  .text.__aeabi_float_init
-                0x100013b0       0x68 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
-                0x100013b0                __aeabi_float_init
+                0x10001634       0x68 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
+                0x10001634                __aeabi_float_init
  .text.float_table_shim_on_use_helper
-                0x10001418       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
-                0x10001418                float_table_shim_on_use_helper
- .text          0x10001444       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
-                0x10001444                __aeabi_mem_init
- .text.memcpy   0x10001454        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
-                0x10001454                __wrap_memcpy
-                0x10001454                __wrap___aeabi_memcpy
+                0x1000169c       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
+                0x1000169c                float_table_shim_on_use_helper
+ .text          0x100016c8       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
+                0x100016c8                __aeabi_mem_init
+ .text.memcpy   0x100016d8        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
+                0x100016d8                __wrap_memcpy
+                0x100016d8                __wrap___aeabi_memcpy
  .text._out_char
-                0x10001460       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
+                0x100016e4       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
  .text.weak_raw_vprintf
-                0x10001470       0x30 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
-                0x10001470                weak_raw_vprintf
- .text._exit    0x100014a0        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
-                0x100014a0                _exit
- .text._fini    0x100014a4        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
-                0x100014a4                _fini
- .text.exit     0x100014a8        0x8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
-                0x100014a8                exit
+                0x100016f4       0x30 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
+                0x100016f4                weak_raw_vprintf
+ .text._exit    0x10001724        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+                0x10001724                _exit
+ .text._fini    0x10001728        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+                0x10001728                _fini
+ .text.exit     0x1000172c        0x8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+                0x1000172c                exit
  .text.runtime_init
-                0x100014b0       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
-                0x100014b0                runtime_init
+                0x10001734       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+                0x10001734                runtime_init
  .text.stdio_out_chars_no_crlf
-                0x100014dc       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+                0x10001760       0x10 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
  .text.stdio_out_chars_crlf
-                0x100014ec       0x90 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+                0x10001770       0x90 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
  .text.stdio_put_string
-                0x1000157c       0xf4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
-                0x1000157c                stdio_put_string
+                0x10001800       0xf4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+                0x10001800                stdio_put_string
  .text.__wrap_putchar
-                0x10001670       0x94 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
-                0x10001670                __wrap_putchar
-                0x10001670                stdio_putchar
+                0x100018f4       0x94 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+                0x100018f4                __wrap_putchar
+                0x100018f4                stdio_putchar
  .text.__wrap_puts
-                0x10001704       0x3c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
-                0x10001704                stdio_puts
-                0x10001704                __wrap_puts
- .text.strlen   0x10001740       0x60 C:/Program Files/ArmToolchain/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(libc_a-strlen-stub.o)
-                0x10001740                strlen
+                0x10001988       0x3c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+                0x10001988                stdio_puts
+                0x10001988                __wrap_puts
+ .text.strlen   0x100019c4       0x60 C:/Program Files/ArmToolchain/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(libc_a-strlen-stub.o)
+                0x100019c4                strlen
+ *fill*         0x10001a24        0x4 
  .text.strlen.__stub
-                0x100017a0       0x30 linker stubs
+                0x10001a28       0x30 linker stubs
  *(.fini)
  *crtbegin.o(.ctors)
  *crtbegin?.o(.ctors)
@@ -2977,156 +2977,156 @@ END GROUP
  *(EXCLUDE_FILE(*crtend.o *crtend?.o) .dtors)
  *(SORT_BY_NAME(.dtors.*))
  *(.dtors)
-                0x100017d0                        . = ALIGN (0x4)
+                0x10001a58                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__bothinit_array_start = .)
-                0x100017d0                        PROVIDE (__preinit_array_start = .)
+                0x10001a58                        PROVIDE (__preinit_array_start = .)
  *(SORT_BY_NAME(.preinit_array.*))
  .preinit_array.00100
-                0x100017d0        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100017d0                __pre_init_runtime_init_early_resets
+                0x10001a58        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x10001a58                __pre_init_runtime_init_early_resets
  .preinit_array.00101
-                0x100017d4        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100017d4                __pre_init_runtime_init_usb_power_down
+                0x10001a5c        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x10001a5c                __pre_init_runtime_init_usb_power_down
  .preinit_array.00275
-                0x100017d8        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
+                0x10001a60        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
  .preinit_array.00300
-                0x100017dc        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
+                0x10001a64        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
  .preinit_array.00350
-                0x100017e0        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
+                0x10001a68        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
  .preinit_array.00350
-                0x100017e4        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
+                0x10001a6c        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
  .preinit_array.00500
-                0x100017e8        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100017e8                __pre_init_runtime_init_clocks
+                0x10001a70        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x10001a70                __pre_init_runtime_init_clocks
  .preinit_array.00600
-                0x100017ec        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100017ec                __pre_init_runtime_init_post_clock_resets
+                0x10001a74        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x10001a74                __pre_init_runtime_init_post_clock_resets
  .preinit_array.00700
-                0x100017f0        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100017f0                __pre_init_runtime_init_rp2040_gpio_ie_disable
+                0x10001a78        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x10001a78                __pre_init_runtime_init_rp2040_gpio_ie_disable
  .preinit_array.01000
-                0x100017f4        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100017f4                __pre_init_runtime_init_spin_locks_reset
+                0x10001a7c        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x10001a7c                __pre_init_runtime_init_spin_locks_reset
  .preinit_array.01100
-                0x100017f8        0x4 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
-                0x100017f8                __pre_init_runtime_init_mutex
+                0x10001a80        0x4 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
+                0x10001a80                __pre_init_runtime_init_mutex
  .preinit_array.10080
-                0x100017fc        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
-                0x100017fc                __pre_init_runtime_init_install_ram_vector_table
+                0x10001a84        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x10001a84                __pre_init_runtime_init_install_ram_vector_table
  .preinit_array.11000
-                0x10001800        0x4 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
-                0x10001800                __pre_init_runtime_init_default_alarm_pool
+                0x10001a88        0x4 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x10001a88                __pre_init_runtime_init_default_alarm_pool
  .preinit_array.YYYYY
-                0x10001804        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
-                0x10001804                __pre_init_first_per_core_initializer
+                0x10001a8c        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+                0x10001a8c                __pre_init_first_per_core_initializer
  .preinit_array.ZZZZZ.01200
-                0x10001808        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
-                0x10001808                __pre_init_runtime_init_per_core_irq_priorities
+                0x10001a90        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+                0x10001a90                __pre_init_runtime_init_per_core_irq_priorities
  *(.preinit_array)
-                0x1000180c                        PROVIDE (__preinit_array_end = .)
-                0x1000180c                        . = ALIGN (0x4)
-                0x1000180c                        PROVIDE (__init_array_start = .)
+                0x10001a94                        PROVIDE (__preinit_array_end = .)
+                0x10001a94                        . = ALIGN (0x4)
+                0x10001a94                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array)
-                0x1000180c                        PROVIDE (__init_array_end = .)
+                0x10001a94                        PROVIDE (__init_array_end = .)
                 [!provide]                        PROVIDE (__bothinit_array_end = .)
-                0x1000180c                        . = ALIGN (0x4)
+                0x10001a94                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array)
                 [!provide]                        PROVIDE (__fini_array_end = .)
                 [!provide]                        PROVIDE (__dso_handle = 0x0)
  *(.eh_frame*)
-                0x1000180c                        . = ALIGN (0x4)
+                0x10001a94                        . = ALIGN (0x4)
 
-.glue_7         0x1000180c        0x0
- .glue_7        0x1000180c        0x0 linker stubs
+.glue_7         0x10001a94        0x0
+ .glue_7        0x10001a94        0x0 linker stubs
 
-.glue_7t        0x1000180c        0x0
- .glue_7t       0x1000180c        0x0 linker stubs
+.glue_7t        0x10001a94        0x0
+ .glue_7t       0x10001a94        0x0 linker stubs
 
-.vfp11_veneer   0x1000180c        0x0
- .vfp11_veneer  0x1000180c        0x0 linker stubs
+.vfp11_veneer   0x10001a94        0x0
+ .vfp11_veneer  0x10001a94        0x0 linker stubs
 
-.v4_bx          0x1000180c        0x0
- .v4_bx         0x1000180c        0x0 linker stubs
+.v4_bx          0x10001a94        0x0
+ .v4_bx         0x10001a94        0x0 linker stubs
 
-.iplt           0x1000180c        0x0
- .iplt          0x1000180c        0x0 CMakeFiles/blink.dir/main.c.obj
+.iplt           0x10001a94        0x0
+ .iplt          0x10001a94        0x0 CMakeFiles/blink.dir/main.c.obj
 
-.rodata         0x1000180c       0xd4
+.rodata         0x10001a94       0xd4
  *(EXCLUDE_FILE(*libm.a: *libgcc.a:) .rodata*)
  .rodata.panic.str1.4
-                0x1000180c       0x7c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
+                0x10001a94       0x7c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
                                  0x11 (size before relaxing)
  .rodata.timer_hardware_alarm_claim.str1.4
-                0x10001888        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+                0x10001b10        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
                                  0x22 (size before relaxing)
  .rodata.hard_assertion_failure.str1.4
-                0x10001888        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+                0x10001b10        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
                                   0xc (size before relaxing)
  .rodata.str1.4
-                0x10001888        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b10        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
                                  0x3c (size before relaxing)
  .rodata.__bi_84
-                0x10001888        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b10        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .rodata.__bi_78
-                0x10001894        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b1c        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .rodata.__bi_54
-                0x100018a0        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b28        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .rodata.__bi_48
-                0x100018ac        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b34        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .rodata.__bi_42
-                0x100018b8        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b40        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .rodata.__bi_34
-                0x100018c4        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b4c        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .rodata.__bi_26
-                0x100018d0        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b58        0xc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .rodata.crlf_str.0
-                0x100018dc        0x2 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+                0x10001b64        0x2 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
  *(.srodata*)
-                0x100018e0                        . = ALIGN (0x4)
- *fill*         0x100018de        0x2 
+                0x10001b68                        . = ALIGN (0x4)
+ *fill*         0x10001b66        0x2 
  *(SORT_BY_ALIGNMENT(SORT_BY_NAME(.flashdata*)))
-                0x100018e0                        . = ALIGN (0x4)
+                0x10001b68                        . = ALIGN (0x4)
 
 .ARM.extab
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x100018e0                        __exidx_start = .
+                0x10001b68                        __exidx_start = .
 
 .ARM.exidx
  *(.ARM.exidx* .gnu.linkonce.armexidx.*)
-                0x100018e0                        __exidx_end = .
-                0x100018e0                        . = ALIGN (0x4)
-                0x100018e0                        __binary_info_start = .
+                0x10001b68                        __exidx_end = .
+                0x10001b68                        . = ALIGN (0x4)
+                0x10001b68                        __binary_info_start = .
 
-.binary_info    0x100018e0       0x1c
+.binary_info    0x10001b68       0x1c
  *(.binary_info.keep.*)
  .binary_info.keep.__bi_ptr84
-                0x100018e0        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b68        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .binary_info.keep.__bi_ptr78
-                0x100018e4        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b6c        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .binary_info.keep.__bi_ptr54
-                0x100018e8        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b70        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .binary_info.keep.__bi_ptr48
-                0x100018ec        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b74        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .binary_info.keep.__bi_ptr42
-                0x100018f0        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b78        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .binary_info.keep.__bi_ptr34
-                0x100018f4        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b7c        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  .binary_info.keep.__bi_ptr26
-                0x100018f8        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+                0x10001b80        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
  *(.binary_info.*)
-                0x100018fc                        __binary_info_end = .
-                0x100018fc                        . = ALIGN (0x4)
+                0x10001b84                        __binary_info_end = .
+                0x10001b84                        . = ALIGN (0x4)
 
-.xip_ram        0x15000000        0x0 load address 0x100018fc
+.xip_ram        0x15000000        0x0 load address 0x10001b84
                 0x15000000                        __xip_ram_start__ = .
                 0x15000000                        . = ALIGN (0x4)
  *(.xip_ram*)
                 0x15000000                        . = ALIGN (0x4)
                 0x15000000                        __xip_ram_end__ = .
-                0x100018fc                        __xip_ram_source__ = LOADADDR (.xip_ram)
+                0x10001b84                        __xip_ram_source__ = LOADADDR (.xip_ram)
 
 .ram_vector_table
                 0x20000000       0xc0
@@ -3140,7 +3140,7 @@ END GROUP
                 0x200000c0                        . = ALIGN (0x4)
  *(.uninitialized_data*)
 
-.data           0x200000c0      0x128 load address 0x100018fc
+.data           0x200000c0      0x128 load address 0x10001b84
                 0x200000c0                        __data_start__ = .
  *(vtable)
  *(.time_critical*)
@@ -3192,18 +3192,18 @@ END GROUP
  *(.jcr)
                 0x200001e8                        . = ALIGN (0x4)
 
-.igot.plt       0x200001e8        0x0 load address 0x10001a24
+.igot.plt       0x200001e8        0x0 load address 0x10001cac
  .igot.plt      0x200001e8        0x0 CMakeFiles/blink.dir/main.c.obj
 
-.tdata          0x200001e8        0x0 load address 0x10001a24
+.tdata          0x200001e8        0x0 load address 0x10001cac
                 0x200001e8                        . = ALIGN (0x4)
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x200001e8                        __tdata_end = .
                 0x200001e8                        PROVIDE (__data_end__ = .)
-                0x100018fc                        __etext = LOADADDR (.data)
+                0x10001b84                        __etext = LOADADDR (.data)
                 0x200001e8                        . = ALIGN (0x4)
 
-.tbss           0x200001e8        0x0 load address 0x10001a24
+.tbss           0x200001e8        0x0 load address 0x10001cac
                 0x200001e8                        __bss_start__ = .
                 0x200001e8                        __tls_base = .
  *(.tbss .tbss.* .gnu.linkonce.tb.*)
@@ -3211,10 +3211,10 @@ END GROUP
                 0x200001e8                        . = ALIGN (0x4)
                 0x200001e8                        __tls_end = .
 
-.tbss_space     0x200001e8        0x0 load address 0x10001a24
+.tbss_space     0x200001e8        0x0 load address 0x10001cac
                 0x200001e8                        . = (__bss_start__ + SIZEOF (.tbss))
 
-.bss            0x200001e8      0x3d4 load address 0x10001a24
+.bss            0x200001e8      0x404 load address 0x10001cac
                 0x200001e8                        . = ALIGN (0x4)
                 0x200001e8                        __tbss_end = .
  *(SORT_BY_ALIGNMENT(SORT_BY_NAME(.bss*)))
@@ -3224,33 +3224,48 @@ END GROUP
                 0x20000368                sd_table
  .bss.sf_table  0x20000468      0x100 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
                 0x20000468                sf_table
- .bss.claimed   0x20000568        0x1 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
- *fill*         0x20000569        0x3 
+ .bss.M         0x20000568       0x20 CMakeFiles/blink.dir/main.c.obj
+                0x20000568                M
+ .bss.claimed   0x20000588        0x1 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+ *fill*         0x20000589        0x3 
  .bss.configured_freq
-                0x2000056c       0x28 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
- .bss.drivers   0x20000594        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
- .bss.filter    0x20000598        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+                0x2000058c       0x28 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+ .bss.drivers   0x200005b4        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+ .bss.filter    0x200005b8        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
  .bss.lazy_vsnprintf
-                0x2000059c        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
- .bss.pools     0x200005a0       0x10 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x200005bc        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
+ .bss.pools     0x200005c0       0x10 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+ .bss.prevSwState.1
+                0x200005d0        0x6 CMakeFiles/blink.dir/main.c.obj
+ *fill*         0x200005d6        0x2 
+ .bss.pump_on_flag
+                0x200005d8        0x2 CMakeFiles/blink.dir/main.c.obj
+                0x200005d8                pump_on_flag
+ *fill*         0x200005da        0x2 
  .bss.sf_clz_func
-                0x200005b0        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
-                0x200005b0                sf_clz_func
- .bss.time      0x200005b4        0x6 CMakeFiles/blink.dir/main.c.obj
-                0x200005b4                time
- .bss.ms.0      0x200005ba        0x2 CMakeFiles/blink.dir/main.c.obj
+                0x200005dc        0x4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
+                0x200005dc                sf_clz_func
+ .bss.time      0x200005e0        0x6 CMakeFiles/blink.dir/main.c.obj
+                0x200005e0                time
+ .bss.ms.2      0x200005e6        0x2 CMakeFiles/blink.dir/main.c.obj
+ .bss.step_state.0
+                0x200005e8        0x1 CMakeFiles/blink.dir/main.c.obj
+ .bss.switchPressedFlag
+                0x200005e9        0x1 CMakeFiles/blink.dir/main.c.obj
+                0x200005e9                switchPressedFlag
  *(COMMON)
                 [!provide]                        PROVIDE (__global_pointer$ = (. + 0x800))
  *(.sbss*)
-                0x200005bc                        . = ALIGN (0x4)
-                0x200005bc                        __bss_end__ = .
+                0x200005ec                        . = ALIGN (0x4)
+ *fill*         0x200005ea        0x2 
+                0x200005ec                        __bss_end__ = .
                 [!provide]                        PROVIDE (__tls_start = SIZEOF (.tdata)?ADDR (.tdata):ADDR (.tbss))
                 [!provide]                        PROVIDE (__tls_size = (__tls_end - __tls_start))
                 0x00000001                        PROVIDE (__tls_align = MAX (ALIGNOF (.tdata), ALIGNOF (.tbss)))
                 [!provide]                        PROVIDE (__tls_size_align = ALIGN (__tls_size, __tls_align))
                 0x00000008                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 0x00000000                        PROVIDE (__tdata_size = SIZEOF (.tdata))
-                0x10001a24                        PROVIDE (__tdata_source = LOADADDR (.tdata))
+                0x10001cac                        PROVIDE (__tdata_source = LOADADDR (.tdata))
                 0x00000000                        PROVIDE (__tbss_size = SIZEOF (.tbss))
                 [!provide]                        PROVIDE (__tbss_offset = (ADDR (.tbss) - __tls_start))
 
@@ -3264,53 +3279,53 @@ END GROUP
                 0x00000000                        __tls_size_align = DEFINED (__tls_size_align)?__tls_size_align:ALIGN (__tls_size, __tls_align)
                 0x00000008                        __arm32_tls_tcb_offset = DEFINED (__arm32_tls_tcb_offset)?__arm32_tls_tcb_offset:MAX (0x8, __tls_align)
                 0x00000000                        __tdata_size = DEFINED (__tdata_size)?__tdata_size:SIZEOF (.tdata)
-                0x10001a24                        __tdata_source = DEFINED (__tdata_source)?__tdata_source:LOADADDR (.tdata)
+                0x10001cac                        __tdata_source = DEFINED (__tdata_source)?__tdata_source:LOADADDR (.tdata)
                 0x00000000                        __tbss_size = DEFINED (__tbss_size)?__tbss_size:SIZEOF (.tbss)
                 0x00000000                        __tbss_offset = DEFINED (__tbss_offset)?__tbss_offset:(ADDR (.tbss) - __tls_start)
                 0x00000001                        __tlsX_align = DEFINED (__tlsX_align)?__tlsX_align:(SIZEOF (.tlsX_not_needed_marker) > 0x0)?0x4:__tls_align
                 0x00000000                        __tlsX_size_align = DEFINED (__tlsX_size_align)?__tlsX_size_align:(SIZEOF (.tlsX_not_needed_marker) > 0x0)?0x0:__tls_size_align
 
-.tls0           0x200005bc        0x0 load address 0x10001a24
-                0x200005bc                        . = ALIGN (__tlsX_align)
-                0x200005bc                        PROVIDE (__tls0_base = .)
-                0x200005bc                        . = (. + __tlsX_size_align)
+.tls0           0x200005ec        0x0 load address 0x10001cac
+                0x200005ec                        . = ALIGN (__tlsX_align)
+                0x200005ec                        PROVIDE (__tls0_base = .)
+                0x200005ec                        . = (. + __tlsX_size_align)
 
-.tls1           0x200005bc        0x0 load address 0x10001a24
-                0x200005bc                        . = ALIGN (__tlsX_align)
-                0x200005bc                        PROVIDE (__tls1_base = .)
-                0x200005bc                        . = (. + __tlsX_size_align)
+.tls1           0x200005ec        0x0 load address 0x10001cac
+                0x200005ec                        . = ALIGN (__tlsX_align)
+                0x200005ec                        PROVIDE (__tls1_base = .)
+                0x200005ec                        . = (. + __tlsX_size_align)
 
 .persistent_data
-                0x200005bc        0x0 load address 0x10001a24
-                0x200005bc                        __persistent_data_start__ = .
+                0x200005ec        0x0 load address 0x10001cac
+                0x200005ec                        __persistent_data_start__ = .
  *(.persistent_data*)
-                0x200005bc                        . = ALIGN (0x4)
+                0x200005ec                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__persistent_data_end__ = .)
 
 .dummy_pre_heap
-                0x200005bc        0x0 load address 0x10001a24
-                0x200005bc                        . = .
+                0x200005ec        0x0 load address 0x10001cac
+                0x200005ec                        . = .
 
-.heap           0x200005bc      0x800
-                0x200005bc                        __end__ = .
-                0x200005bc                        end = __end__
+.heap           0x200005ec      0x800
+                0x200005ec                        __end__ = .
+                0x200005ec                        end = __end__
  *(.heap*)
- .heap          0x200005bc      0x800 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
+ .heap          0x200005ec      0x800 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
                 0x20040000                        __HeapLimit = DEFINED (HEAP_LIMIT)?HEAP_LIMIT:(ORIGIN (RAM) + LENGTH (RAM))
 
-.scratch_x      0x20040000        0x0 load address 0x10001a24
+.scratch_x      0x20040000        0x0 load address 0x10001cac
                 0x20040000                        __scratch_x_start__ = .
  *(.scratch_x.*)
                 0x20040000                        . = ALIGN (0x4)
                 0x20040000                        __scratch_x_end__ = .
-                0x10001a24                        __scratch_x_source__ = LOADADDR (.scratch_x)
+                0x10001cac                        __scratch_x_source__ = LOADADDR (.scratch_x)
 
-.scratch_y      0x20041000        0x0 load address 0x10001a24
+.scratch_y      0x20041000        0x0 load address 0x10001cac
                 0x20041000                        __scratch_y_start__ = .
  *(.scratch_y.*)
                 0x20041000                        . = ALIGN (0x4)
                 0x20041000                        __scratch_y_end__ = .
-                0x10001a24                        __scratch_y_source__ = LOADADDR (.scratch_y)
+                0x10001cac                        __scratch_y_source__ = LOADADDR (.scratch_y)
 
 .stack1_dummy
  *(.stack1*)
@@ -3322,9 +3337,9 @@ END GROUP
 .rel.dyn        0x20041800        0x0
  .rel.iplt      0x20041800        0x0 CMakeFiles/blink.dir/main.c.obj
 
-.flash_end      0x10001a24        0x0
+.flash_end      0x10001cac        0x0
  *(.embedded_end_block*)
-                0x10001a24                        PROVIDE (__flash_binary_end = .)
+                0x10001cac                        PROVIDE (__flash_binary_end = .)
                 0x20040000                        __StackLimit = (ORIGIN (RAM) + LENGTH (RAM))
                 0x20041000                        __StackOneTop = (ORIGIN (SCRATCH_X) + LENGTH (SCRATCH_X))
                 0x20042000                        __StackTop = (ORIGIN (SCRATCH_Y) + LENGTH (SCRATCH_Y))
@@ -3343,124 +3358,124 @@ END GROUP
 OUTPUT(blink.elf elf32-littlearm)
 LOAD linker stubs
 
-.debug_info     0x00000000    0x1ab86
- .debug_info    0x00000000      0xe8f CMakeFiles/blink.dir/main.c.obj
- .debug_info    0x00000e8f     0x2365 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
- .debug_info    0x000031f4      0x1c4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
- .debug_info    0x000033b8      0x98a CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
- .debug_info    0x00003d42      0x460 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
- .debug_info    0x000041a2      0x248 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
- .debug_info    0x000043ea     0x2279 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
- .debug_info    0x00006663      0x166 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
- .debug_info    0x000067c9     0x27ae CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
- .debug_info    0x00008f77     0x4cae CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
- .debug_info    0x0000dc25     0x2aa7 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
- .debug_info    0x000106cc     0x2e9b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
- .debug_info    0x00013567      0x501 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
- .debug_info    0x00013a68      0x24d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
- .debug_info    0x00013cb5      0x65f CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
- .debug_info    0x00014314      0x1d5 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
- .debug_info    0x000144e9      0x20b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
- .debug_info    0x000146f4      0x7ef CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
- .debug_info    0x00014ee3      0x786 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
- .debug_info    0x00015669       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
- .debug_info    0x0001568c       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
- .debug_info    0x000156af       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
- .debug_info    0x000156d2      0x291 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
- .debug_info    0x00015963       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
- .debug_info    0x00015986       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
- .debug_info    0x000159a9      0x291 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
- .debug_info    0x00015c3a       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
- .debug_info    0x00015c5d       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
- .debug_info    0x00015c80      0x2b1 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
- .debug_info    0x00015f31     0x230c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
- .debug_info    0x0001823d       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
- .debug_info    0x00018260      0xbba CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
- .debug_info    0x00018e1a     0x1d6c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+.debug_info     0x00000000    0x1b1c2
+ .debug_info    0x00000000     0x14cb CMakeFiles/blink.dir/main.c.obj
+ .debug_info    0x000014cb     0x2365 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
+ .debug_info    0x00003830      0x1c4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
+ .debug_info    0x000039f4      0x98a CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
+ .debug_info    0x0000437e      0x460 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
+ .debug_info    0x000047de      0x248 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
+ .debug_info    0x00004a26     0x2279 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+ .debug_info    0x00006c9f      0x166 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
+ .debug_info    0x00006e05     0x27ae CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
+ .debug_info    0x000095b3     0x4cae CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+ .debug_info    0x0000e261     0x2aa7 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+ .debug_info    0x00010d08     0x2e9b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+ .debug_info    0x00013ba3      0x501 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
+ .debug_info    0x000140a4      0x24d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
+ .debug_info    0x000142f1      0x65f CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
+ .debug_info    0x00014950      0x1d5 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
+ .debug_info    0x00014b25      0x20b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+ .debug_info    0x00014d30      0x7ef CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+ .debug_info    0x0001551f      0x786 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
+ .debug_info    0x00015ca5       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
+ .debug_info    0x00015cc8       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
+ .debug_info    0x00015ceb       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
+ .debug_info    0x00015d0e      0x291 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
+ .debug_info    0x00015f9f       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
+ .debug_info    0x00015fc2       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
+ .debug_info    0x00015fe5      0x291 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
+ .debug_info    0x00016276       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
+ .debug_info    0x00016299       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
+ .debug_info    0x000162bc      0x2b1 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+ .debug_info    0x0001656d     0x230c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
+ .debug_info    0x00018879       0x23 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
+ .debug_info    0x0001889c      0xbba CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+ .debug_info    0x00019456     0x1d6c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
 
-.debug_abbrev   0x00000000     0x4c66
- .debug_abbrev  0x00000000      0x3ba CMakeFiles/blink.dir/main.c.obj
- .debug_abbrev  0x000003ba      0x4e1 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
- .debug_abbrev  0x0000089b      0x131 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
- .debug_abbrev  0x000009cc      0x328 CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
- .debug_abbrev  0x00000cf4      0x218 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
- .debug_abbrev  0x00000f0c      0x1b4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
- .debug_abbrev  0x000010c0      0x5f8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
- .debug_abbrev  0x000016b8       0xf4 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
- .debug_abbrev  0x000017ac      0x490 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
- .debug_abbrev  0x00001c3c      0x67f CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
- .debug_abbrev  0x000022bb      0x4fb CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
- .debug_abbrev  0x000027b6      0x574 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
- .debug_abbrev  0x00002d2a      0x1dc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
- .debug_abbrev  0x00002f06      0x14b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
- .debug_abbrev  0x00003051      0x1c2 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
- .debug_abbrev  0x00003213      0x123 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
- .debug_abbrev  0x00003336      0x179 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
- .debug_abbrev  0x000034af      0x271 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
- .debug_abbrev  0x00003720      0x2b5 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
- .debug_abbrev  0x000039d5       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
- .debug_abbrev  0x000039e7       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
- .debug_abbrev  0x000039f9       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
- .debug_abbrev  0x00003a0b      0x180 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
- .debug_abbrev  0x00003b8b       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
- .debug_abbrev  0x00003b9d       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
- .debug_abbrev  0x00003baf      0x179 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
- .debug_abbrev  0x00003d28       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
- .debug_abbrev  0x00003d3a       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
- .debug_abbrev  0x00003d4c       0xbe CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
- .debug_abbrev  0x00003e0a      0x4f5 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
- .debug_abbrev  0x000042ff       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
- .debug_abbrev  0x00004311      0x365 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
- .debug_abbrev  0x00004676      0x5f0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+.debug_abbrev   0x00000000     0x4c43
+ .debug_abbrev  0x00000000      0x397 CMakeFiles/blink.dir/main.c.obj
+ .debug_abbrev  0x00000397      0x4e1 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
+ .debug_abbrev  0x00000878      0x131 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
+ .debug_abbrev  0x000009a9      0x328 CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
+ .debug_abbrev  0x00000cd1      0x218 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
+ .debug_abbrev  0x00000ee9      0x1b4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
+ .debug_abbrev  0x0000109d      0x5f8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+ .debug_abbrev  0x00001695       0xf4 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
+ .debug_abbrev  0x00001789      0x490 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
+ .debug_abbrev  0x00001c19      0x67f CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+ .debug_abbrev  0x00002298      0x4fb CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+ .debug_abbrev  0x00002793      0x574 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+ .debug_abbrev  0x00002d07      0x1dc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
+ .debug_abbrev  0x00002ee3      0x14b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
+ .debug_abbrev  0x0000302e      0x1c2 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
+ .debug_abbrev  0x000031f0      0x123 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
+ .debug_abbrev  0x00003313      0x179 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+ .debug_abbrev  0x0000348c      0x271 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+ .debug_abbrev  0x000036fd      0x2b5 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
+ .debug_abbrev  0x000039b2       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
+ .debug_abbrev  0x000039c4       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
+ .debug_abbrev  0x000039d6       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
+ .debug_abbrev  0x000039e8      0x180 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
+ .debug_abbrev  0x00003b68       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
+ .debug_abbrev  0x00003b7a       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
+ .debug_abbrev  0x00003b8c      0x179 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
+ .debug_abbrev  0x00003d05       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
+ .debug_abbrev  0x00003d17       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
+ .debug_abbrev  0x00003d29       0xbe CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+ .debug_abbrev  0x00003de7      0x4f5 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
+ .debug_abbrev  0x000042dc       0x12 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
+ .debug_abbrev  0x000042ee      0x365 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+ .debug_abbrev  0x00004653      0x5f0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
 
 .debug_loclists
-                0x00000000     0xf7f9
+                0x00000000     0xfd43
  .debug_loclists
-                0x00000000      0x2b4 CMakeFiles/blink.dir/main.c.obj
+                0x00000000      0x7fe CMakeFiles/blink.dir/main.c.obj
  .debug_loclists
-                0x000002b4     0x1997 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
+                0x000007fe     0x1997 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
  .debug_loclists
-                0x00001c4b      0x36d CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
+                0x00002195      0x36d CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
  .debug_loclists
-                0x00001fb8      0x101 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
+                0x00002502      0x101 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
  .debug_loclists
-                0x000020b9       0x7d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
+                0x00002603       0x7d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
  .debug_loclists
-                0x00002136     0x103c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+                0x00002680     0x103c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
  .debug_loclists
-                0x00003172       0x41 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
+                0x000036bc       0x41 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
  .debug_loclists
-                0x000031b3      0xad8 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
+                0x000036fd      0xad8 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
  .debug_loclists
-                0x00003c8b     0x296a CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x000041d5     0x296a CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
  .debug_loclists
-                0x000065f5     0x18f6 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+                0x00006b3f     0x18f6 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
  .debug_loclists
-                0x00007eeb     0x2d7e CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+                0x00008435     0x2d7e CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
  .debug_loclists
-                0x0000ac69      0x1cf CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
+                0x0000b1b3      0x1cf CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
  .debug_loclists
-                0x0000ae38       0x47 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
+                0x0000b382       0x47 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
  .debug_loclists
-                0x0000ae7f      0x351 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
+                0x0000b3c9      0x351 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
  .debug_loclists
-                0x0000b1d0       0x48 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
+                0x0000b71a       0x48 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
  .debug_loclists
-                0x0000b218       0x7e CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+                0x0000b762       0x7e CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
  .debug_loclists
-                0x0000b296      0x14f CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x0000b7e0      0x14f CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
  .debug_loclists
-                0x0000b3e5       0x69 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
+                0x0000b92f       0x69 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
  .debug_loclists
-                0x0000b44e       0x3d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
+                0x0000b998       0x3d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
  .debug_loclists
-                0x0000b48b       0x59 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
+                0x0000b9d5       0x59 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
  .debug_loclists
-                0x0000b4e4     0x3100 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
+                0x0000ba2e     0x3100 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
  .debug_loclists
-                0x0000e5e4      0x419 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+                0x0000eb2e      0x419 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
  .debug_loclists
-                0x0000e9fd      0xdfc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+                0x0000ef47      0xdfc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
 
 .debug_aranges  0x00000000      0xea8
  .debug_aranges
@@ -3531,173 +3546,173 @@ LOAD linker stubs
                 0x00000de0       0xc8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
 
 .debug_rnglists
-                0x00000000     0x2a6d
+                0x00000000     0x2c40
  .debug_rnglists
-                0x00000000       0x6a CMakeFiles/blink.dir/main.c.obj
+                0x00000000      0x23d CMakeFiles/blink.dir/main.c.obj
  .debug_rnglists
-                0x0000006a      0x514 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
+                0x0000023d      0x514 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
  .debug_rnglists
-                0x0000057e       0x19 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
+                0x00000751       0x19 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
  .debug_rnglists
-                0x00000597       0xb6 CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
+                0x0000076a       0xb6 CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
  .debug_rnglists
-                0x0000064d       0x58 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
+                0x00000820       0x58 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
  .debug_rnglists
-                0x000006a5       0x3d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
+                0x00000878       0x3d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
  .debug_rnglists
-                0x000006e2      0x3cc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+                0x000008b5      0x3cc CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
  .debug_rnglists
-                0x00000aae       0x1f CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
+                0x00000c81       0x1f CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
  .debug_rnglists
-                0x00000acd      0x322 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
+                0x00000ca0      0x322 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
  .debug_rnglists
-                0x00000def      0x7bf CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+                0x00000fc2      0x7bf CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
  .debug_rnglists
-                0x000015ae      0x2b6 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+                0x00001781      0x2b6 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
  .debug_rnglists
-                0x00001864      0x60e CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+                0x00001a37      0x60e CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
  .debug_rnglists
-                0x00001e72       0x41 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
+                0x00002045       0x41 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
  .debug_rnglists
-                0x00001eb3       0x2b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
+                0x00002086       0x2b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
  .debug_rnglists
-                0x00001ede      0x112 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
+                0x000020b1      0x112 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
  .debug_rnglists
-                0x00001ff0       0x1f CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
+                0x000021c3       0x1f CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
  .debug_rnglists
-                0x0000200f       0x6d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+                0x000021e2       0x6d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
  .debug_rnglists
-                0x0000207c       0x4a CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+                0x0000224f       0x4a CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
  .debug_rnglists
-                0x000020c6       0x20 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
+                0x00002299       0x20 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
  .debug_rnglists
-                0x000020e6       0x43 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
+                0x000022b9       0x43 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
  .debug_rnglists
-                0x00002129       0x38 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
+                0x000022fc       0x38 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
  .debug_rnglists
-                0x00002161       0xf9 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
+                0x00002334       0xf9 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
  .debug_rnglists
-                0x0000225a       0x14 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
+                0x0000242d       0x14 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
  .debug_rnglists
-                0x0000226e       0x99 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
+                0x00002441       0x99 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
  .debug_rnglists
-                0x00002307       0xe5 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
+                0x000024da       0xe5 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
  .debug_rnglists
-                0x000023ec       0x13 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
+                0x000025bf       0x13 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
  .debug_rnglists
-                0x000023ff       0x38 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
+                0x000025d2       0x38 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
  .debug_rnglists
-                0x00002437       0x25 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
+                0x0000260a       0x25 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
  .debug_rnglists
-                0x0000245c      0x2c6 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
+                0x0000262f      0x2c6 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
  .debug_rnglists
-                0x00002722       0x1b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
+                0x000028f5       0x1b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
  .debug_rnglists
-                0x0000273d       0x8b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+                0x00002910       0x8b CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
  .debug_rnglists
-                0x000027c8      0x2a5 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+                0x0000299b      0x2a5 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
 
-.debug_line     0x00000000    0x17040
- .debug_line    0x00000000      0x73b CMakeFiles/blink.dir/main.c.obj
- .debug_line    0x0000073b     0x1bc8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
- .debug_line    0x00002303      0x2c3 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
- .debug_line    0x000025c6      0x9fb CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
- .debug_line    0x00002fc1      0x596 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
- .debug_line    0x00003557      0x43e CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
- .debug_line    0x00003995     0x1946 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
- .debug_line    0x000052db      0x36b CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
- .debug_line    0x00005646     0x1d40 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
- .debug_line    0x00007386     0x3659 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
- .debug_line    0x0000a9df     0x1f16 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
- .debug_line    0x0000c8f5     0x268a CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
- .debug_line    0x0000ef7f      0x5c7 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
- .debug_line    0x0000f546      0x3c0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
- .debug_line    0x0000f906      0x481 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
- .debug_line    0x0000fd87      0x3ee CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
- .debug_line    0x00010175      0x397 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
- .debug_line    0x0001050c      0x804 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
- .debug_line    0x00010d10      0x6b1 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
- .debug_line    0x000113c1      0x108 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
- .debug_line    0x000114c9      0x2ee CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
- .debug_line    0x000117b7      0x452 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
- .debug_line    0x00011c09      0x4f7 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
- .debug_line    0x00012100      0x66d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
- .debug_line    0x0001276d      0x3d2 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
- .debug_line    0x00012b3f      0x405 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
- .debug_line    0x00012f44      0x195 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
- .debug_line    0x000130d9       0x94 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
- .debug_line    0x0001316d      0x1c3 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
- .debug_line    0x00013330     0x1c2f CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
- .debug_line    0x00014f5f       0xa3 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
- .debug_line    0x00015002      0x9f4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
- .debug_line    0x000159f6     0x164a CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+.debug_line     0x00000000    0x17728
+ .debug_line    0x00000000      0xe23 CMakeFiles/blink.dir/main.c.obj
+ .debug_line    0x00000e23     0x1bc8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
+ .debug_line    0x000029eb      0x2c3 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
+ .debug_line    0x00002cae      0x9fb CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
+ .debug_line    0x000036a9      0x596 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
+ .debug_line    0x00003c3f      0x43e CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
+ .debug_line    0x0000407d     0x1946 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+ .debug_line    0x000059c3      0x36b CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
+ .debug_line    0x00005d2e     0x1d40 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
+ .debug_line    0x00007a6e     0x3659 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+ .debug_line    0x0000b0c7     0x1f16 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+ .debug_line    0x0000cfdd     0x268a CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+ .debug_line    0x0000f667      0x5c7 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
+ .debug_line    0x0000fc2e      0x3c0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
+ .debug_line    0x0000ffee      0x481 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
+ .debug_line    0x0001046f      0x3ee CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
+ .debug_line    0x0001085d      0x397 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+ .debug_line    0x00010bf4      0x804 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+ .debug_line    0x000113f8      0x6b1 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
+ .debug_line    0x00011aa9      0x108 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
+ .debug_line    0x00011bb1      0x2ee CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
+ .debug_line    0x00011e9f      0x452 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
+ .debug_line    0x000122f1      0x4f7 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
+ .debug_line    0x000127e8      0x66d CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
+ .debug_line    0x00012e55      0x3d2 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
+ .debug_line    0x00013227      0x405 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
+ .debug_line    0x0001362c      0x195 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
+ .debug_line    0x000137c1       0x94 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
+ .debug_line    0x00013855      0x1c3 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+ .debug_line    0x00013a18     0x1c2f CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
+ .debug_line    0x00015647       0xa3 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
+ .debug_line    0x000156ea      0x9f4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+ .debug_line    0x000160de     0x164a CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
 
-.debug_str      0x00000000     0x4ddf
- .debug_str     0x00000000     0x4ddf CMakeFiles/blink.dir/main.c.obj
-                                0xb78 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
+.debug_str      0x00000000     0x4e21
+ .debug_str     0x00000000     0x4e21 CMakeFiles/blink.dir/main.c.obj
+                                0xbc9 (size before relaxing)
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
                                 0xd0b (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
                                 0x243 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
                                 0x3c6 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
                                 0x36f (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
                                 0x282 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
                                 0xb41 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
                                 0x24e (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
                                 0x849 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
                                0x1226 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
                                 0xa71 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
                                 0xf13 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
                                 0x4ad (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
                                 0x2d0 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
                                 0x395 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
                                 0x285 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
                                 0x2d5 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
                                 0x808 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
                                 0x4dd (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
                                  0xc1 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
                                  0xc4 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
                                  0xc6 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
                                 0x30b (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
                                  0xcc (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
                                  0xc4 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
                                 0x2f0 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
                                  0xca (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
                                  0xc1 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
                                 0x43f (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
                                 0x527 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
                                  0xb5 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
                                 0x7c4 (size before relaxing)
- .debug_str     0x00004ddf        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+ .debug_str     0x00004e21        0x0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
                                 0xf4f (size before relaxing)
 
 .comment        0x00000000       0x45
@@ -3827,32 +3842,32 @@ LOAD linker stubs
  .ARM.attributes
                 0x0000059c       0x2c C:/Program Files/ArmToolchain/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(libc_a-strlen-stub.o)
 
-.debug_frame    0x00000000     0x19c4
- .debug_frame   0x00000000       0x6c CMakeFiles/blink.dir/main.c.obj
- .debug_frame   0x0000006c      0x2ac CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
- .debug_frame   0x00000318       0x44 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
- .debug_frame   0x0000035c       0x9c CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
- .debug_frame   0x000003f8       0xa4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
- .debug_frame   0x0000049c       0x30 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
- .debug_frame   0x000004cc      0x1f4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
- .debug_frame   0x000006c0       0x20 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
- .debug_frame   0x000006e0      0x1dc CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
- .debug_frame   0x000008bc      0x2d4 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
- .debug_frame   0x00000b90      0x2b8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
- .debug_frame   0x00000e48      0x26c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
- .debug_frame   0x000010b4       0x44 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
- .debug_frame   0x000010f8       0x40 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
- .debug_frame   0x00001138       0xa0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
- .debug_frame   0x000011d8       0x40 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
- .debug_frame   0x00001218       0x70 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
- .debug_frame   0x00001288       0x84 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
- .debug_frame   0x0000130c       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
- .debug_frame   0x00001338       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
- .debug_frame   0x00001364       0x28 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
- .debug_frame   0x0000138c      0x1e4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
- .debug_frame   0x00001570      0x198 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
- .debug_frame   0x00001708      0x29c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
- .debug_frame   0x000019a4       0x20 C:/Program Files/ArmToolchain/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(libc_a-strlen-stub.o)
+.debug_frame    0x00000000     0x19d4
+ .debug_frame   0x00000000       0x7c CMakeFiles/blink.dir/main.c.obj
+ .debug_frame   0x0000007c      0x2ac CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
+ .debug_frame   0x00000328       0x44 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
+ .debug_frame   0x0000036c       0x9c CMakeFiles/blink.dir/pico-sdk/src/common/hardware_claim/claim.c.obj
+ .debug_frame   0x00000408       0xa4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
+ .debug_frame   0x000004ac       0x30 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
+ .debug_frame   0x000004dc      0x1f4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+ .debug_frame   0x000006d0       0x20 CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/lock_core.c.obj
+ .debug_frame   0x000006f0      0x1dc CMakeFiles/blink.dir/pico-sdk/src/common/pico_sync/mutex.c.obj
+ .debug_frame   0x000008cc      0x2d4 CMakeFiles/blink.dir/pico-sdk/src/common/pico_time/time.c.obj
+ .debug_frame   0x00000ba0      0x2b8 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+ .debug_frame   0x00000e58      0x26c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+ .debug_frame   0x000010c4       0x44 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
+ .debug_frame   0x00001108       0x40 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
+ .debug_frame   0x00001148       0xa0 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
+ .debug_frame   0x000011e8       0x40 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
+ .debug_frame   0x00001228       0x70 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+ .debug_frame   0x00001298       0x84 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+ .debug_frame   0x0000131c       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
+ .debug_frame   0x00001348       0x2c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
+ .debug_frame   0x00001374       0x28 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
+ .debug_frame   0x0000139c      0x1e4 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
+ .debug_frame   0x00001580      0x198 CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+ .debug_frame   0x00001718      0x29c CMakeFiles/blink.dir/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+ .debug_frame   0x000019b4       0x20 C:/Program Files/ArmToolchain/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(libc_a-strlen-stub.o)
 
 .debug_line_str
                 0x00000000      0x3e7
